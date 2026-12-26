@@ -107,6 +107,7 @@ Run `npm run build` before `npm test`. One test of `@tensorpass/aiconnect-elemen
 | `apps/demo` | The bookshop playground. |
 | `examples/web-components` | A bookshop page with a chat in Web Components and its own MCP server, which opens in StackBlitz. |
 | `examples/vue` | A Vue 3 app with a chat and a bookshop MCP server, the running version of the Vue quickstart. |
+| `examples/nextjs` | A Next.js App Router bookshop with the side panel in a client component and a stateless MCP route at `/api/mcp`. |
 | `integrations/wordpress` | The WordPress plugin. |
 | `integrations/claude-code` | The Claude Code plugin. Its `skills` folder holds the five Agent Skills, the only copy in the repository, which the plugin installs and `npx skills add tensorpass/aiconnect` reads. `.claude-plugin/marketplace.json` at the root lists the plugin. |
 | `scripts` | The checks of a release and of a package's install, the publishing scripts, and the release notes taken from the changelog. |
